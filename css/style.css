@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&display=swap');
+body{
+	font-family: 'Catamaran', sans-serif;
+	color: #898989;	
+}
+:root{
+	--color-negro:#282d33;
+	--menu-hover:#282d33;
+	--fondo-footer:#30363d;
+	--color-footer:#898989;
+}
+header{
+	background-color: #fff;
+}
+footer{
+	background-color: var(--fondo-footer);
+	color: var(--color-footer);
+	padding: 20px 0;
+	text-align: center;
+	font-size: 13px;
+}
+.carousel img{
+	height: 600px;
+}
+
+.carousel-caption{
+	bottom: 120px;
+}
+
+.carousel-caption h1{
+	font-size: 70px;
+	color: #FFFFF;
+	font-weight: 800;
+}
+
+.carousel-caption p{
+	font-size: 18px;
+	color:#FFFFF;
+}
+
+.btn-main{
+	background:#FFFFFF;
+	color: #282d33;
+	border-radius: 30px;
+	padding: 10px 25px;
+	font-size: 12px;
+	text-decoration: none;
+}
+
+.carousel-indicators button{
+	width: 10px;
+	height: 10px;
+	background:#FFFFF;
+	border-radius: 50%;
+}
+
+
+.intro{
+	padding: 60px 0;
+}
+
+.intro h5{
+	color: #282d33;
+	font-size: 22px;
+	margin-top: 25px;
+	margin-bottom: 15px;
+}
+
+.intro p{
+	color: #898989;
+	font-size: 16px;
+	line-height: 1.8;
+	padding: 0 20px;
+}
+
+
+
+.services{
+	padding: 60px 0;
+}
+
+.services img{
+	margin-bottom: 20px;
+}
+
+.services h6{
+	color: #282d33;
+	font-size: 20px;
+	margin-bottom: 15px;
+}
+
+.services p{
+	color: #898989;
+	font-size: 15px;
+	line-height: 1.8;
+	padding: 0 10px;
+}
+
+
+.cta{
+	background-image:url("../img/home-grid-banner.jpg");
+	background-position: center;
+	padding: 90px 0;
+	text-align: center;
+}
+
+.overlay h2{
+	color: #FFFFF;
+	font-size: 50px;
+	font-weight: 800;
+	margin-bottom: 15px;
+}
+
+.overlay p{
+	color: #fff;
+	font-size: 18px;
+	margin-bottom: 25px;
+}
+
+.btn-main{
+	background: white;
+	color: #282d33;
+	border-radius: 30px;
+	padding: 12px 28px;
+	font-size: 12px;
+	text-decoration: none;
+}
+
+
+.clients{
+	padding: 60px 0;
+}
+
+.clients img{
+	max-height: 50px;
+}
